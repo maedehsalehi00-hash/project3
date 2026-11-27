@@ -1,5 +1,3 @@
-# Student/status.py
-
 def check_status(average):
     """تعیین وضعیت قبولی یا مردودی بر اساس معدل"""
     if average >= 10:
